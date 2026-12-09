@@ -1,0 +1,156 @@
+
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #222;
+    transition: 0.3s;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #2563eb;
+    color: white;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header button {
+    margin-top: 15px;
+}
+
+/* Profile container */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+/* Profile card */
+.profile-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    margin: 5px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Profile image */
+.profile-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    margin-bottom: 8px;
+}
+
+.role {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.profile-card p {
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* Skills */
+.skills {
+    margin: 15px 0;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 10px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Profile information */
+.profile-info {
+    display: none;
+    background-color: white;
+    max-width: 500px;
+    margin: 10px auto 30px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-info h2 {
+    margin-bottom: 15px;
+}
+
+/* Dark mode */
+.dark {
+    background-color: #111827;
+    color: white;
+}
+
+.dark .profile-card,
+.dark .profile-info {
+    background-color: #1f2937;
+    color: white;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .profile-info {
+        width: 90%;
+    }
+}

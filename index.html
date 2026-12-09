@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Profile Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Our Team</h1>
+        <p>Meet our talented developers</p>
+        <button onclick="toggleMode()"> Dark Mode</button>
+    </header>
+
+    <section class="profile-container">
+
+        <!-- Profile 1 -->
+        <div class="profile-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL1v8_h6d9zXSf2SBHKrMvQcJkuup-amjpyHuxHAIkOA&s=10" alt="karan">
+            <h2>yadav karan </h2>
+            <p class="role">cyber security</p>
+            <p>good experience about cyber security</p>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button onclick="viewProfile('yadav karan', 'Cyber Security', 'Expert in HTML, CSS and JavaScript.')">
+                View Profile
+            </button>
+        </div>
+
+        <!-- Profile 2 -->
+        <div class="profile-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRssfI7YqDjYo6-DKUaxrXmbuyrB7ohUq3G2UTNVVa1wQ&s=10" alt="Mayur">
+            <h2>pradeshi Mayur</h2>
+            <p class="role">Backend Developer</p>
+            <p>backend developer, good experience.</p>
+
+            <div class="skills">
+                <span>Node.js</span>
+                <span>Python</span>
+                <span>SQL</span>
+            </div>
+
+            <button onclick="viewProfile(' pradeshi Mayur', 'Backend Developer', 'Working  with Node.js, Python and databases.')">
+                View Profile
+            </button>
+        </div>
+
+        <!-- Profile 3 -->
+        <div class="profile-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6kcyfFKiZ9FC77P3978-Npp8jBMBDYVJDNyIe6o9uVg&s=10" alt="shubham">
+            <h2>Singh Shubham</h2>
+            <p class="role">UI/UX Designer</p>
+            <p>Creates modern and user-Friendly designs.</p>
+
+            <div class="skills">
+                <span>Figma</span>
+                <span>UI Design</span>
+                <span>CSS</span>
+            </div>
+
+            <button onclick="viewProfile('Singh Shubham', 'UI/UX Designer', 'Specializes in Figma and user-friendly designs.')">
+                View Profile
+            </button>
+        </div>
+
+    </section>
+
+    <div id="profile-info" class="profile-info">
+        <h2>Profile Information</h2>
+        <p id="profile-name"></p>
+        <p id="profile-role"></p>
+        <p id="profile-description"></p>
+        <button onclick="closeProfile()">Close</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
